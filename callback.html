@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Video Manager — TikTok callback</title>
+<style>
+  body { font-family: -apple-system, "Segoe UI", Roboto, Arial, sans-serif; background: #14171a; color: #e9e9e4; padding: 3rem 1.5rem; }
+  .box { max-width: 560px; margin: 0 auto; }
+  code { display: block; background: #1b1f22; border: 1px solid #2c3134; border-radius: 6px; padding: 1rem; word-break: break-all; font-size: 1.1rem; margin: 1rem 0; }
+  button { background: #6cb39c; color: #14171a; border: none; border-radius: 6px; padding: 0.6rem 1.2rem; font-size: 1rem; cursor: pointer; }
+</style>
+</head>
+<body>
+  <div class="box">
+    <h2>Скопируй код и вставь в терминал</h2>
+    <code id="code">—</code>
+    <button onclick="copyCode()">Скопировать</button>
+    <p id="status"></p>
+  </div>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get("code") || params.get("error") || "код не найден в URL";
+    document.getElementById("code").textContent = code;
+    function copyCode() {
+      navigator.clipboard.writeText(code);
+      document.getElementById("status").textContent = "Скопировано.";
+    }
+  </script>
+</body>
+</html>
