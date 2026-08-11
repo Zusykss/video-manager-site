@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Manager — Overview & Privacy Policy</title>
+
+<!-- TikTok verification meta tag: вставь сюда строку, которую даст TikTok -->
+<!-- <meta name="tiktok-developers-site-verification" content="ВСТАВЬ_СЮДА"> -->
+
+<style>
+  :root {
+    --bg: #faf9f6;
+    --surface: #f1efe9;
+    --text: #1e211d;
+    --text-dim: #5b6058;
+    --border: #ddd9d0;
+    --accent: #3b6e5e;
+    --accent-soft: #e4ede9;
+  }
+  * { box-sizing: border-box; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, "Segoe UI", s-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 4rem 1.5rem 6rem;
+  }
+  .page { max-width: 680px; margin: 0 auto; }
+  .eyebrow {
+    display: inline-block;
+    font-size: 0.75rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 0.3em 0.7em;
+    border-radius: 3px;
+    margin-bottom: 1.5rem;
+  }
+  h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(1.8rem, 4vw, 2.4rem);
+    line-height: 1.2;
+    margin: 0 0 0.5rem;
+  }
+  .subtitle { color: var(--text-dim); font-size: 1.05rem; margin: 0 0 3rem; }
+  h2 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 1.3rem;
+    margin: 3rem 0 1rem;
+    padding-top: 2rem;
+    border-top: 1px solid var(--border);
+  }
+  h2:first-of-type { padding-top: 0; border-top: none; }
+  p { margin: 0 0 1rem; max-width: 62ch; }
+  ul { margin: 0 0 1rem; padding-left: 1.3rem; }
+  li { margin-bottom: 0.5rem; max-width: 60ch; }
+  .meta { display: grid; grid-template-columns: auto 1fr; gap: 0.4rem 1.2rem; font-size: 0.95rem; margin: 1.5rem 0; }
+  .meta dt { color: var(--text-dim); }
+  .meta dd { margin: 0; }
+  a { color: var(--accent); }
+  footer {
+    margin-top: 4rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+    color: var(--text-dim);
+    font-size: 0.85rem;
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <span class="eyebrow">Personal utility · single-user</span>
+    <h1>Video Manager</h1>
+    <p class="subtitle">A private tool that re-publishes a video its owner already has to their own YouTube and TikTok
+accounts.</p>
+
+    <h2 id="overview">What it does</h2>
+    <p>
+      Video Manager is a personal automation tool operated by a single account owner.
+      The owner sends it a video (a download they posted themselves)
+      through a private Telegram bot. The tool then uploads that same video to the owner's own
+      YouTube and TikTok accounts, using each platform's official upload API.
+    </p>
+    <p>
+      It is not a public service, does not accept input from anyone besides its owner, and does not
+      make any content or account visible orbeyond the owner's own
+      connected platform accounts.
+    </p>
+
+    <h2 id="privacy">Privacy policy</h2>
+    <p>
+      <strong>Data handled.</strong> The tooheir captions/titles, and the
+      OAuth access tokens needed to upload on the owner's behalf. All of this is provided directly by
+      the owner and stored only on infrastructure the owner controls.
+    </p>
+    <ul>
+      <li>Video files and captions are used ntent to the platforms the owner selects —nothing is analyzed, resold, or shared for advertising.</li>
+      <li>OAuth tokens are stored locally and used only to call the upload endpoint of the corresponding platform
+(YouTube Data API, TikTok Content Posting AP
+      <li>No data is shared with any party other than the destination platform the owner explicitly chose for that upload.</li>
+      <li>The owner can revoke platform accegle Account or TikTok Account settings, which immediately stops all further uploads.</li>
+    </ul>
+
+    <dl class="meta">
+      <dt>Operator</dt>
+      <dd>Independent developer, personal pr
+      <dt>Contact</dt>
+      <dd><a href="mailto:zusykss@gmail.com"
+      <dt>Data retention</dt>
+      <dd>Video files kept only until upload completes; tokens kept until revoked by owner</dd>
+    </dl>
+
+    <footer>
+      Video Manager — internal tool, not dis
+    </footer>
+  </div>
+</body>
+</html>
